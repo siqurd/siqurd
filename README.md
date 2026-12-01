@@ -1,4 +1,8 @@
-![Sarvin Aliyev — industrial software engineer. Software that talks to real equipment: field devices, industrial protocols, SCADA and ERP.](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img src="assets/banner-light.png" width="100%" alt="Sarvin Aliyev — industrial software engineer. Software that talks to real equipment: field devices, industrial protocols, SCADA and ERP.">
+</picture>
 
 # Sarvin Aliyev
 
