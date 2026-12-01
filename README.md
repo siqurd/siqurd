@@ -1,14 +1,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img src="assets/banner-light.png" width="100%" alt="Sarvin Aliyev — industrial software engineer. Software that talks to real equipment: field devices, industrial protocols, SCADA and ERP.">
+  <img src="assets/banner-light.png" width="100%" alt="Sarvin Aliyev, industrial software engineer. Software that talks to real equipment: field devices, industrial protocols, SCADA and ERP.">
 </picture>
 
 # Sarvin Aliyev
 
 **Industrial software engineer · SCADA, IIoT and industrial protocols on .NET**
 
-Founder and product engineer at [LUNASOFT](https://lunasoft.az), based in Baku. Since 2022 I have been building software that talks to real equipment — PLCs, energy meters, gas and utility infrastructure — and turning that data into products people use every day.
+Founder and product engineer at [LUNASOFT](https://lunasoft.az), based in Baku. Since 2022 I have been building software that talks to real equipment (PLCs, energy meters, gas and utility infrastructure) and turning that data into products people use every day.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sarvinaliyev-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sarvinaliyev/)
 [![Website](https://img.shields.io/badge/lunasoft.az-111?style=flat-square&logo=googlechrome&logoColor=white)](https://lunasoft.az)
@@ -41,7 +41,7 @@ Also built and operated in production (private): SCADA and real-time monitoring 
 idea → architecture → backend → data → interface → deployment → operation
 ```
 
-I care about the whole system—not only whether the code works, but whether the product is clear, reliable, maintainable and genuinely useful in real operating conditions.
+I care about the whole system: not only whether the code works, but whether the product is clear, reliable, maintainable and genuinely useful in real operating conditions.
 
 ## Core engineering
 
