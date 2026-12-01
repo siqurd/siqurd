@@ -1,4 +1,4 @@
-![Sarvin Aliyev — Engineering products that connect worlds](assets/profile.png)
+![Sarvin Aliyev — industrial software engineer. Software that talks to real equipment: field devices, industrial protocols, SCADA and ERP.](assets/banner.png)
 
 # Sarvin Aliyev
 
