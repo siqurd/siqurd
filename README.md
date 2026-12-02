@@ -22,7 +22,6 @@ Founder and product engineer at [LUNASOFT](https://lunasoft.az), based in Baku. 
 | **[LunaLink for ESP32](https://github.com/lunasoft-llc/lunalink-esp32)** | LunaLink node in portable C11 for ESP-IDF: connects an ESP32 to a LunaLink master over Wi-Fi | C, ESP-IDF |
 | **[MODBUS 360](https://github.com/lunasoft-llc/modbus-360)** | Cross-platform Modbus TCP/RTU master, slave simulator and diagnostics workbench, with AI register-map import from PDF manuals | .NET 9, Avalonia |
 | **[MQTT360](https://github.com/lunasoft-llc/mqtt-360)** | Local-first MQTT desktop workspace: client, embedded broker, dashboards, recorder and alarms | Tauri, Rust, React |
-| **[DevToys.ApiTester](https://github.com/lunasoft-llc/DevToys.ApiTester)** | Fast, local-first API client extension for DevToys 2 | .NET, C# |
 
 Also built and operated in production (private): SCADA and real-time monitoring platforms, an ERP, IoT/smart-home device platforms, a QR restaurant menu and ordering SaaS, POS and fiscal integrations, and field-engineer mobile apps for gas utilities.
 
